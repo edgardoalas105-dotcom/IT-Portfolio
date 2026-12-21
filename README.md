@@ -36,6 +36,7 @@ This portfolio documents my learning process, practical exercises, and technical
 
 | Project | Status |
 |---|---|
+| [JARVIS - Linux IT Support and Automation Lab](projects/JARVIS/README.md) | Active - v0.9.7 |
 | Windows Installation and Configuration | Planned |
 | Hardware Diagnostics | Planned |
 | Linux Administration | Planned |
